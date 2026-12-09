@@ -1,0 +1,16 @@
+{
+  "name": "shopee-bot-editor",
+  "version": "8.0.0",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.63.0",
+    "dotenv": "^16.3.1",
+    "fluent-ffmpeg": "^2.1.2",
+    "fs-extra": "^11.1.1",
+    "uuid": "^9.0.0",
+    "axios": "^1.6.0"
+  }
+}
